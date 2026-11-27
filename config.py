@@ -1,0 +1,4 @@
+MAX_CHARS = 10_000
+WORKING_DIR = "./calculator"
+TIMEOUT_SEC = 30
+MAX_ITERS = 20
